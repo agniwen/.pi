@@ -18,7 +18,7 @@
     "npm:@narumitw/pi-plan-mode",
     "npm:@juicesharp/rpiv-todo",
     "npm:pi-deepseek-search",
-    "npm:pi-cc-extensions"
+    "npm:pi-collapse-tools"
   ],
   "images": {
     "blockImages": true
@@ -26,5 +26,14 @@
   "defaultTools": [
     "+codemode"
   ],
-  "theme": "cc-light/cc-dark"
+  "theme": "system",
+  "lastChangelogVersion": "1.7.0",
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0",
+    "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.90.0",
+    "{\"source\":\"npm:@narumitw/pi-plan-mode\",\"scope\":\"user\"}": "0.63.3",
+    "{\"source\":\"npm:pi-cc-extensions\",\"scope\":\"user\"}": "1.0.24"
+  },
+  "fullscreenScrollbar": "auto",
+  "showHardwareCursor": true
 }
