@@ -31,9 +31,10 @@
   "extensionChangelogVersions": {
     "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0",
     "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.90.0",
-    "{\"source\":\"npm:@narumitw/pi-plan-mode\",\"scope\":\"user\"}": "0.63.3",
+    "{\"source\":\"npm:@narumitw/pi-plan-mode\",\"scope\":\"user\"}": "0.63.4",
     "{\"source\":\"npm:pi-cc-extensions\",\"scope\":\"user\"}": "1.0.24"
   },
   "fullscreenScrollbar": "auto",
-  "showHardwareCursor": true
+  "showHardwareCursor": false,
+  "editorPaddingX": 1
 }
